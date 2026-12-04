@@ -1,4 +1,4 @@
-# ETHRC – Finger test bench: force measurement with uncertainty
+# HRI test bench – load cell force measurement with uncertainty
 
 A load cell (TAL220B + NAU7802 ADC) read by an Arduino, with the tools to characterise it, calibrate it, and use it to measure force with a quantified uncertainty. The Feetech HLS3606M servo reading is already in the firmware but only works on a board with a second hardware UART (Mega, ESP32).
 
@@ -20,8 +20,6 @@ The work is organised as a pipeline. Each step produces the data the next one ne
 | `arudino_code_load_cell_only/` | Older, simpler version of the firmware (load cell only, no INT-pin fallback) |
 | `drift/` | Drift and settling-time characterisation. **Has its own [README](drift/README.md)** with hardware wiring, firmware details and troubleshooting |
 | `measure_calib/` | Calibration measurement, model fitting with uncertainty budget, live GUI, next-measurement suggestions. **Has its own [README](measure_calib/README.md)** |
-| `rig print 1/`, `rig schema 1.png` | CAD / STL files and schematic of the mechanical rig |
-| `meeting 06.11.pptx` | Meeting slides |
 
 ## Quick start
 
