@@ -1,0 +1,18 @@
+{
+  "mass_g": 1094.0,
+  "tol_g": 0.547,
+  "baseline_s": 30.0,
+  "messages": [],
+  "base_mean": -121183.21026282854,
+  "base_std": 92.44696531823907,
+  "fs_hz": 79.8254767206788,
+  "t_base_end": 30.01548,
+  "t_on": 40.463432,
+  "t_stable": 42.781012,
+  "jump_counts": 433077.9570982716,
+  "k_counts_per_g": 395.86650557428845,
+  "t_hold_stable": 162.924724,
+  "t_off": 166.00657999999999,
+  "t_end": 237.540812,
+  "stop_reason": "revenu \u00e0 la normale"
+}

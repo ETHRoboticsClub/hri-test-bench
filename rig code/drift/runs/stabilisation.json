@@ -1,0 +1,156 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-04T15:19:13",
+  "criterion": {
+    "type": "band+slope",
+    "band_g": [
+      -0.5,
+      0.5
+    ],
+    "slope_g_s": "auto",
+    "window_s": 2.0,
+    "hold_s": 10.0,
+    "description": "mean within [-0.5, +0.5] g AND |slope| < auto (1.5 x P99.5 of the stable slope)"
+  },
+  "usage": "from stabilisation import wait_times ; t_place, t_removal = wait_times('99.9', mass=1500, load_duration=30)",
+  "models": {
+    "after_placement": {
+      "model": "mass",
+      "columns": [
+        "1",
+        "m"
+      ],
+      "beta": [
+        -1.3562292561808948,
+        0.004783746812510705
+      ],
+      "XtX_inv": [
+        [
+          0.7666645110871506,
+          -0.000593375673000415
+        ],
+        [
+          -0.000593375673000415,
+          5.644285515699015e-07
+        ]
+      ],
+      "s2": 1.0215926237969177,
+      "dof": 5,
+      "n": 7,
+      "rmse_loo_s": 1.6637215780857249,
+      "mass_min_g": 341.0,
+      "mass_max_g": 2111.0,
+      "duration_min_s": 124.819964,
+      "duration_max_s": 322.93890799999997,
+      "equation": "t = -1.356 +0.005·mass_g s"
+    },
+    "after_removal": {
+      "model": "constant",
+      "columns": [
+        "1"
+      ],
+      "beta": [
+        2.3929085714285803
+      ],
+      "XtX_inv": [
+        [
+          0.14285714285714285
+        ]
+      ],
+      "s2": 4.148026439447601,
+      "dof": 6,
+      "n": 7,
+      "rmse_loo_s": 2.1998554905619443,
+      "mass_min_g": 341.0,
+      "mass_max_g": 2111.0,
+      "duration_min_s": 124.819964,
+      "duration_max_s": 322.93890799999997,
+      "equation": "t = +2.393 s"
+    }
+  },
+  "model_comparison": {
+    "after_placement": {
+      "constant": 2.9793934287555914,
+      "log-mass": 3.0406838819872073,
+      "mass": 1.6637215780857249
+    },
+    "after_removal": {
+      "constant": 2.1998554905619443,
+      "log-mass": 2.2710638402062315,
+      "mass": 2.2479219683790745,
+      "log-mass+duration": 2.473179208903646
+    }
+  },
+  "runs": [
+    {
+      "run": "drift_20261202_142627",
+      "mass_g": 1020.0,
+      "load_duration_s": 127.09679600000001,
+      "t_place_s": 4.176927999999997,
+      "t_removal_s": 6.577876000000003,
+      "noise_load_g": 0.8167523318456377,
+      "noise_empty_g": 0.1909291165353623,
+      "zero_after_removal_g": 0.3041521504374388
+    },
+    {
+      "run": "drift_20261202_150647",
+      "mass_g": 1094.0,
+      "load_duration_s": 139.69298,
+      "t_place_s": 3.833199999999998,
+      "t_removal_s": 1.2526080000000093,
+      "noise_load_g": 0.6994493724694223,
+      "noise_empty_g": 0.17486234311736623,
+      "zero_after_removal_g": -0.21089665963645815
+    },
+    {
+      "run": "drift_20261202_152057",
+      "mass_g": 1094.0,
+      "load_duration_s": 125.54314799999999,
+      "t_place_s": 2.430332,
+      "t_removal_s": 1.1149560000000065,
+      "noise_load_g": 0.5826166896808482,
+      "noise_empty_g": 0.16419197618275716,
+      "zero_after_removal_g": 0.17816362797913002
+    },
+    {
+      "run": "drift_20261202_152514",
+      "mass_g": 679.0,
+      "load_duration_s": 124.819964,
+      "t_place_s": 1.9040919999999986,
+      "t_removal_s": 1.0648079999999993,
+      "noise_load_g": 0.3314392349900695,
+      "noise_empty_g": 0.1749999160747613,
+      "zero_after_removal_g": 0.003939294846016139
+    },
+    {
+      "run": "drift_20261202_153010",
+      "mass_g": 1020.0,
+      "load_duration_s": 322.93890799999997,
+      "t_place_s": 2.5553840000000037,
+      "t_removal_s": 1.2277440000000297,
+      "noise_load_g": 0.720524345661646,
+      "noise_empty_g": 0.16953514015566246,
+      "zero_after_removal_g": 0.22021620602187966
+    },
+    {
+      "run": "drift_20261202_162605",
+      "mass_g": 2111.0,
+      "load_duration_s": 155.93876,
+      "t_place_s": 9.494664,
+      "t_removal_s": 2.0297680000000184,
+      "noise_load_g": 2.859471441688849,
+      "noise_empty_g": 0.18004079447672233,
+      "zero_after_removal_g": 0.2137443981097249
+    },
+    {
+      "run": "drift_20261202_171249",
+      "mass_g": 341.0,
+      "load_duration_s": 166.103524,
+      "t_place_s": 1.3153879999999987,
+      "t_removal_s": 3.482599999999991,
+      "noise_load_g": 0.2700498765378831,
+      "noise_empty_g": 0.17473815540687665,
+      "zero_after_removal_g": -0.0841951074425749
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "generated_at": "20261202_181311",
+  "runs": [
+    "calib_20261202_175152"
+  ],
+  "model": {
+    "type": "polynomial",
+    "degree": 3,
+    "coef_g": [
+      -1.6491277231489652,
+      0.00254235211220016,
+      -4.107770968019695e-11,
+      2.9409926178661614e-17
+    ],
+    "input": "x = raw - raw_tare (raw_tare = mean of the empty cell, redo every session)",
+    "output": "mass_g = sum(coef_g[i] * x**i) ; force_N = mass_g / 1000 * 9.80665"
+  },
+  "uncertainty_model": {
+    "deg": 3,
+    "scale": 835965.3199916318,
+    "c_scaled": [
+      -1.6491277231489652,
+      2125.3181970068076,
+      -28.706665144127765,
+      17.181406684965072
+    ],
+    "cov_scaled": [
+      [
+        0.10615278181661687,
+        -0.763428960605215,
+        1.4575334727617733,
+        -0.8052295121509305
+      ],
+      [
+        -0.7634289606052138,
+        5.870391899199576,
+        -11.571156003159873,
+        6.509999063018782
+      ],
+      [
+        1.4575334727617726,
+        -11.571156003159873,
+        23.345461811215944,
+        -13.344520568070214
+      ],
+      [
+        -0.8052295121509301,
+        6.509999063018783,
+        -13.344520568070216,
+        7.7200031102855595
+      ]
+    ],
+    "coef_g": [
+      -1.6491277231489652,
+      0.00254235211220016,
+      -4.107770968019695e-11,
+      2.9409926178661614e-17
+    ],
+    "alt": {
+      "deg": 2,
+      "scale": 835965.3199916318,
+      "c_scaled": [
+        0.1429668557413431,
+        2110.8297389294717,
+        0.99249839510213
+      ]
+    },
+    "noise": {
+      "a": 0.18304995858897669,
+      "b": 0.000825315775064491,
+      "neff_over_n": 0.78784948482284
+    },
+    "between_g": 0.09391490832207243,
+    "hysteresis_g": null,
+    "hysteresis_rel": null,
+    "zero_bound_g": 0.0,
+    "sessions_rel": null,
+    "reference_abs_g": 0.0,
+    "reference_rel": 0.005,
+    "mass_range_g": [
+      341.0,
+      2112.0
+    ]
+  },
+  "fit_quality": {
+    "loo_rmse_g": {
+      "1": 0.3402311500886375,
+      "2": 0.3396694261910256,
+      "3": 0.20818294699387294
+    },
+    "chi2_red": {
+      "1": 9.68571181960595,
+      "2": 9.555634649413367,
+      "3": 3.548777224327325
+    },
+    "lack_of_fit": {
+      "F": 17.27789774788462,
+      "p": 1.5507201920561542e-05,
+      "df_lof": 3,
+      "df_pe": 18
+    }
+  },
+  "budget_table": [
+    {
+      "mass_g": 100,
+      "n_avg": 1,
+      "random_noise": 0.2655815360954258,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.22510807181580178,
+      "epistemic_model_form": 0.6725252701979104,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 0.2886751345948129,
+      "random": 0.28169764344053216,
+      "epistemic": 0.7091994663360941,
+      "systematic": 0.2886751345948129,
+      "total": 0.8158742419666668,
+      "U95": 1.6317484839333336
+    },
+    {
+      "mass_g": 100,
+      "n_avg": 1000,
+      "random_noise": 0.009461854182347823,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.22510807181580178,
+      "epistemic_model_form": 0.6725252701979104,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 0.2886751345948129,
+      "random": 0.09439034214214546,
+      "epistemic": 0.7091994663360941,
+      "systematic": 0.2886751345948129,
+      "total": 0.7714964374995165,
+      "U95": 1.542992874999033
+    },
+    {
+      "mass_g": 250,
+      "n_avg": 1,
+      "random_noise": 0.3893789023550994,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.11809016011043774,
+      "epistemic_model_form": 0.2673112339939447,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 0.7216878364870323,
+      "random": 0.40054455383191184,
+      "epistemic": 0.292233779249207,
+      "systematic": 0.7216878364870323,
+      "total": 0.875596856248361,
+      "U95": 1.751193712496722
+    },
+    {
+      "mass_g": 250,
+      "n_avg": 1000,
+      "random_noise": 0.013872373998329537,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.11809016011043774,
+      "epistemic_model_form": 0.2673112339939447,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 0.7216878364870323,
+      "random": 0.09493393895490063,
+      "epistemic": 0.292233779249207,
+      "systematic": 0.7216878364870323,
+      "total": 0.7843764197329625,
+      "U95": 1.568752839465925
+    },
+    {
+      "mass_g": 500,
+      "n_avg": 1,
+      "random_noise": 0.5957078461212222,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.06622675445145924,
+      "epistemic_model_form": 0.1161466770744939,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 1.4433756729740645,
+      "random": 0.6030653761703858,
+      "epistemic": 0.13370128496248884,
+      "systematic": 1.4433756729740645,
+      "total": 1.5699991130155087,
+      "U95": 3.1399982260310173
+    },
+    {
+      "mass_g": 500,
+      "n_avg": 1000,
+      "random_noise": 0.021223240358299065,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.06622675445145924,
+      "epistemic_model_form": 0.1161466770744939,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 1.4433756729740645,
+      "random": 0.0962831030682404,
+      "epistemic": 0.13370128496248884,
+      "systematic": 1.4433756729740645,
+      "total": 1.4527490502046125,
+      "U95": 2.905498100409225
+    },
+    {
+      "mass_g": 1000,
+      "n_avg": 1,
+      "random_noise": 1.0083657336534677,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.0699871695815042,
+      "epistemic_model_form": 0.13488113024619355,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 2.886751345948129,
+      "random": 1.0127297086644784,
+      "epistemic": 0.1519576362099676,
+      "systematic": 2.886751345948129,
+      "total": 3.063012556185086,
+      "U95": 6.126025112370172
+    },
+    {
+      "mass_g": 1000,
+      "n_avg": 1000,
+      "random_noise": 0.035924973078238116,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.0699871695815042,
+      "epistemic_model_form": 0.13488113024619355,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 2.886751345948129,
+      "random": 0.10055154745609539,
+      "epistemic": 0.1519576362099676,
+      "systematic": 2.886751345948129,
+      "total": 2.8924963388449902,
+      "U95": 5.7849926776899805
+    },
+    {
+      "mass_g": 1500,
+      "n_avg": 1,
+      "random_noise": 1.421023621185713,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.07905543595647625,
+      "epistemic_model_form": 0.1893844229636927,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 4.330127018922194,
+      "random": 1.4241236399880806,
+      "epistemic": 0.20522237113813732,
+      "systematic": 4.330127018922194,
+      "total": 4.562920595801385,
+      "U95": 9.12584119160277
+    },
+    {
+      "mass_g": 1500,
+      "n_avg": 1000,
+      "random_noise": 0.05062670579817716,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.07905543595647625,
+      "epistemic_model_form": 0.1893844229636927,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 4.330127018922194,
+      "random": 0.1066914867509046,
+      "epistemic": 0.20522237113813732,
+      "systematic": 4.330127018922194,
+      "total": 4.336300185061071,
+      "U95": 8.672600370122142
+    },
+    {
+      "mass_g": 2000,
+      "n_avg": 1,
+      "random_noise": 1.8336815087179585,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.07356222069168127,
+      "epistemic_model_form": 0.0657859888024015,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 5.773502691896258,
+      "random": 1.8360849341518253,
+      "epistemic": 0.09868736816736635,
+      "systematic": 5.773502691896258,
+      "total": 6.059231008584213,
+      "U95": 12.118462017168426
+    },
+    {
+      "mass_g": 2000,
+      "n_avg": 1000,
+      "random_noise": 0.0653284385181162,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.07356222069168127,
+      "epistemic_model_form": 0.0657859888024015,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 5.773502691896258,
+      "random": 0.11440198811366242,
+      "epistemic": 0.09868736816736635,
+      "systematic": 5.773502691896258,
+      "total": 5.7754792307525005,
+      "U95": 11.550958461505001
+    },
+    {
+      "mass_g": 2500,
+      "n_avg": 1,
+      "random_noise": 2.246339396250204,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.40023636968372595,
+      "epistemic_model_form": 1.2833673417010456,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 7.216878364870323,
+      "random": 2.2483017353440076,
+      "epistemic": 1.344329158116574,
+      "systematic": 7.216878364870323,
+      "total": 7.6775917390706985,
+      "U95": 15.355183478141397
+    },
+    {
+      "mass_g": 2500,
+      "n_avg": 1000,
+      "random_noise": 0.08003017123805525,
+      "random_between": 0.09391490832207243,
+      "epistemic_fit": 0.40023636968372595,
+      "epistemic_model_form": 1.2833673417010456,
+      "systematic_hysteresis": 0.0,
+      "systematic_zero_drift": 0.0,
+      "systematic_sessions": 0.0,
+      "systematic_reference": 7.216878364870323,
+      "random": 0.12338897160417424,
+      "epistemic": 1.344329158116574,
+      "systematic": 7.216878364870323,
+      "total": 7.342055506260444,
+      "U95": 14.684111012520887
+    }
+  ],
+  "usage": "from fit_model import load_model ; to_newton, uncertainty = load_model(path) ; F = to_newton(raw, raw_tare) ; u = uncertainty(F, n_avg=100)"
+}

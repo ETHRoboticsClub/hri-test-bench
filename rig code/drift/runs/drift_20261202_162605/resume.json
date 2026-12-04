@@ -1,0 +1,20 @@
+{
+  "run": "drift_20261202_162605",
+  "mass_g": 2111.0,
+  "hold_s": 155.93876,
+  "noise_g_single_sample": 0.2678534279354018,
+  "k_counts_per_g": 395.9560562078327,
+  "creep_end_g": -242.30314524696564,
+  "creep_end_pct": -11.478121518094062,
+  "creep_at_g": {
+    "30s": 0.13027937027754888,
+    "60s": 0.2106876085949807,
+    "120s": 0.27922425445376575
+  },
+  "return_time_s": 10.986984000000007,
+  "tol_g": 1.0555,
+  "residual_end_g": 0.2091121474322037,
+  "recovery_duration_s": 77.24750399999999,
+  "stop_reason": "revenu \u00e0 la normale",
+  "messages": []
+}

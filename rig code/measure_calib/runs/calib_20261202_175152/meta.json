@@ -1,0 +1,187 @@
+{
+  "note": "1 cannette",
+  "port": "COM9",
+  "baud": 115200,
+  "level": "95",
+  "n_points": 1000,
+  "tare_s": 3.0,
+  "full_scale_g": 2500.0,
+  "stabilisation_json": "C:\\Users\\royer\\Documents\\ETH MSc\\ETHRC\\drift\\runs\\stabilisation.json",
+  "waits": [
+    {
+      "mass_g": 341.0,
+      "place_s": 2.7085199636710406,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 16.797512000000005,
+      "kept": true
+    },
+    {
+      "mass_g": 341.2,
+      "place_s": 2.7093400528643183,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 22.70962399999999,
+      "kept": true
+    },
+    {
+      "mass_g": 341.2,
+      "place_s": 2.7093400528643183,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 16.684616000000005,
+      "kept": true
+    },
+    {
+      "mass_g": 341.2,
+      "place_s": 2.7093400528643183,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 16.37155200000001,
+      "kept": true
+    },
+    {
+      "mass_g": 341.2,
+      "place_s": 2.7093400528643183,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 16.32092,
+      "kept": true
+    },
+    {
+      "mass_g": 683.2,
+      "place_s": 4.161003323156936,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 17.937088000000017,
+      "kept": true
+    },
+    {
+      "mass_g": 683.2,
+      "place_s": 4.161003323156936,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 18.663284000000004,
+      "kept": true
+    },
+    {
+      "mass_g": 683.2,
+      "place_s": 4.161003323156936,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 18.67622799999998,
+      "kept": true
+    },
+    {
+      "mass_g": 1092.0,
+      "place_s": 6.045823618652705,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 19.91422,
+      "kept": true
+    },
+    {
+      "mass_g": 1092.0,
+      "place_s": 6.045823618652705,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 20.366596000000015,
+      "kept": true
+    },
+    {
+      "mass_g": 1092.0,
+      "place_s": 6.045823618652705,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 19.815808000000004,
+      "kept": true
+    },
+    {
+      "mass_g": 1092.0,
+      "place_s": 6.045823618652705,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 20.592092000000036,
+      "kept": true
+    },
+    {
+      "mass_g": 1092.0,
+      "place_s": 6.045823618652705,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 20.065872000000013,
+      "kept": true
+    },
+    {
+      "mass_g": 1433.0,
+      "place_s": 7.753169511867547,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 25.829899999999952,
+      "kept": true
+    },
+    {
+      "mass_g": 1433.0,
+      "place_s": 7.753169511867547,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 22.223107999999968,
+      "kept": true
+    },
+    {
+      "mass_g": 1433.0,
+      "place_s": 7.753169511867547,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 25.342028000000028,
+      "kept": true
+    },
+    {
+      "mass_g": 1433.0,
+      "place_s": 7.753169511867547,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 23.638592000000017,
+      "kept": true
+    },
+    {
+      "mass_g": 1770.6,
+      "place_s": 9.553565645016935,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 23.900023999999917,
+      "kept": true
+    },
+    {
+      "mass_g": 1770.6,
+      "place_s": 9.553565645016935,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 23.899872000000073,
+      "kept": true
+    },
+    {
+      "mass_g": 1770.6,
+      "place_s": 9.553565645016935,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 27.10415999999998,
+      "kept": true
+    },
+    {
+      "mass_g": 2112.0,
+      "place_s": 11.462723494183095,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 26.430016000000023,
+      "kept": true
+    },
+    {
+      "mass_g": 2112.0,
+      "place_s": 11.462723494183095,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 26.32930399999998,
+      "kept": true
+    },
+    {
+      "mass_g": 2112.0,
+      "place_s": 11.462723494183095,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 26.140183999999977,
+      "kept": true
+    },
+    {
+      "mass_g": 2112.0,
+      "place_s": 11.462723494183095,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 26.79293999999993,
+      "kept": true
+    },
+    {
+      "mass_g": 2112.0,
+      "place_s": 11.462723494183095,
+      "removal_s": 6.623779982587032,
+      "load_duration_s": 44.80620799999997,
+      "kept": true
+    }
+  ]
+}
